@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/villarino/acts",
+ "path": "argentina/buenos-aires/villarino/acts",
+ "acts": 221,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Villarino (SIBOM)",
+ "name": "Villarino",
+ "code": "AR-B-VILLARINO",
+ "language": "es",
+ "coverage": "221 acts, 221 dated versions from 2019-01-30 to 2026-10-31; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2019-01-30",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Villarino (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
